@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Kaitlyn Lampe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="header">
+
+        <a href="index.html" class="logo">KL<span>.</span></a>
+
+        <button class="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false">☰</button>
+
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <button class="theme-toggle"
+            aria-label="Toggle dark mode">☾</button>
+
+    </header>
+
+    <main>
+
+        <section class="contact-hero">
+            <div class="contact-hero-copy">
+                <p class="eyebrow">LET'S CHAT</p>
+                <h1>I'd Love to <span>Connect.</span></h1>
+                <p>
+                    Have an opportunity, project, or idea in mind?
+                    Send a message and let's start a conversation.
+                </p>
+            </div>
+            <div class="contact-hero-mark">
+                <img src="Kaitlyn Lampe4.jpg" alt="Kaitlyn Lampe">
+            </div>
+        </section>
+
+        <section class="contact-layout">
+            <aside class="contact-details">
+                <p class="eyebrow">CONTACT DETAILS</p>
+                <h2>Say hello.</h2>
+                <p class="contact-intro">
+                    I'm always open to connecting about marketing,
+                    creative projects, and new opportunities.
+                </p>
+
+                <div class="detail-list">
+                    <a href="mailto:your.email@example.com" class="detail-card">
+                        <span class="detail-icon" aria-hidden="true">✉</span>
+                        <span>
+                            <small>Email</small>
+                            <strong>your.email@example.com</strong>
+                        </span>
+                    </a>
+
+                    <div class="detail-card">
+                        <span class="detail-icon" aria-hidden="true">⌂</span>
+                        <span>
+                            <small>Based in</small>
+                            <strong>Cincinnati, Ohio</strong>
+                        </span>
+                    </div>
+
+                    <div class="detail-card">
+                        <span class="detail-icon" aria-hidden="true">↗</span>
+                        <span>
+                            <small>Availability</small>
+                            <strong>Open to opportunities</strong>
+                        </span>
+                    </div>
+                </div>
+            </aside>
+
+            <form class="contact-form" action="#" method="post">
+                <div class="form-heading">
+                    <p class="eyebrow">SEND A MESSAGE</p>
+                    <h2>How can I help?</h2>
+                </div>
+
+                <div class="form-row">
+                    <label>
+                        Name
+                        <input type="text" name="name" placeholder="Your name" required>
+                    </label>
+
+                    <label>
+                        Email
+                        <input type="email" name="email" placeholder="you@example.com" required>
+                    </label>
+                </div>
+
+                <label>
+                    Subject
+                    <input type="text" name="subject" placeholder="What would you like to discuss?">
+                </label>
+
+                <label>
+                    Message
+                    <textarea name="message" rows="6" placeholder="Tell me a little more..." required></textarea>
+                </label>
+
+                <button type="submit" class="button">Send Message </button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="index.html" class="logo">KL<span>.</span></a>
+
+        <p>Designed with creativity and a little pink.</p>
+
+        <p>© 2026 Kaitlyn Lampe</p>
+
+    </footer>
+
+</body>
+</html>
